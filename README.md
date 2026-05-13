@@ -62,7 +62,7 @@ Client freelance project. Static site built with HTML, CSS, JavaScript and deplo
 
 ### 🎓 Education & Certifications
 
-- **Systems Analysis & Development** — Descomplica Faculdade Digital · Graduated 2026 · 1,160h
+- **Systems Analysis & Development** — Descomplica Faculdade 
 - Data Engineering Track — Data Science Academy · 2026
 - Microsoft Power BI for Data Analytics — Data Science Academy · 2026
 - Azure Data Fundamentals (DP-900) — Microsoft Learn · 2026
